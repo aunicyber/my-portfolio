@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<title>YourComments</title>
+	
+<!-- SAME FONTS AS HOMEPAGE -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+<script src="comment.js" defer></script>
+
+	
+<!--=================CSS CODE=================-->
+<style>
+	
+.comments-section {
+  max-width: 800px;
+  margin: 100px auto 0; /* top , left-right , bottom */
+}
+
+
+.comments-section h1 {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 4rem;
+  margin-bottom: 50px;
+  color: #3c3c3c;
+  text-align: center;
+}
+
+.comment-form input,
+.comment-form textarea,
+.comment-form select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-family: 'PT Sans', sans-serif;	
+	
+}
+	
+ .comment-form textarea {
+  resize: vertical;
+  min-height: 60px;
+  max-height: 180px;
+}
+
+
+.comment-form button {
+  padding: 12px;
+  width: 100%;
+  background: #b7b89f;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.comment-form button:hover {
+  background: #777c6d;
+  color: #fff;
+}
+
+.comments-container {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.comment {
+  background: #f3f3f3;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  animation: fadeIn 0.4s ease;
+}
+
+.comment-author {
+  font-weight: bold;
+}
+
+.comment-meta {
+  font-size: 0.85rem;
+  color: #777;
+  margin-bottom: 6px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+	
+</style>
+	
+</head>
+
+<body>
+
+<header>
+	
+  <div class="logo-wrapper">
+    <div class="logo-text">MyPage</div>
+    <div class="logo-triangle"></div>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=auni9148@gmail.com" class="header-button liquid-morph-element-2">
+      <span>Contact Me</span>
+		
+    </a>
+  </div>
+</header>
+	
+
+<!-- Hamburger menu -->
+<input type="checkbox" id="menu-icon" class="menu-icon">
+<label for="menu-icon" class="menu-label">
+  <span></span>
+  <span></span>
+  <span></span>
+</label>
+	
+	
+<!-- Navigation show after click hamburger -->
+<nav class="nav">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="MyBiodata.html">Biodata</a></li>
+    <li><a href="MyPortfolio.html">Portfolio</a></li>
+    <li><a href="MyVideoPage.html">My Video</a></li>
+	<li><a href="MyComments.html">Comments</a></li>
+  </ul>
+</nav>
+
+<section class="comments-section">
+  <div class="bg-animation">
+    <iframe src="circle background.html" scrolling="no"></iframe>
+  </div>
+
+  <h1>COmMents</h1>
+
+  <!-- Comment form -->
+  <form class="comment-form">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <select id="genre">
+      <option value="">Favourite Genre</option>
+      <option>Comedy</option>
+      <option>Slice of Life</option>
+      <option>Horror</option>
+      <option>Mystery</option>
+      <option>Fantasy</option>
+      <option>Science fiction</option>
+      <option>Romance</option>
+      <option>Action</option>
+      <option>Thiller</option>
+      <option>Historical</option>
+    </select>
+
+    <textarea id="comment" placeholder="Let's talk!" maxlength="300" required></textarea>
+    <button type="submit">Post Comment</button>
+  </form>
+
+  <div class="comments-container"></div>
+</section>
+
+
+	
+
+<footer class="footer">
+  &copy; 2025 MyPage. All rights reserved.
+   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=auni9148@gmail.com">Contact Me</a>
+</footer>
+
+	</body>
+</html>

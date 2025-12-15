@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>My Biodata</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+
+<!--============Link style sheet with HTML=============-->
+	
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="bird.css">
+
+	
+<style>
+
+/* ===== Intro Section ===== */
+.intro {
+  max-width: 800px;
+  margin: 120px auto 50px;
+  text-align: center;
+}
+
+.intro h1 {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 4rem;
+  margin-bottom: 20px;
+  color: #3c3c3c;
+}
+
+.intro h1 span {
+  color: #8b6953;
+}
+
+.intro p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  max-width: 600px;
+  margin: 0 auto;
+  color: #3c3c3c;
+}
+
+/* ===== Table Section ===== */
+.table-container {
+  max-width: 700px;
+  margin: 60px auto;
+  background: #b7b89f;
+  padding: 25px;
+  border-radius: 12px;
+  
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #cbcbcb;
+}
+
+th, td {
+  padding: 14px 18px;
+  text-align: left;
+}
+
+th {
+  background: #3c3c3c;
+  color: #ffffff;
+}
+
+tr:nth-child(even) td {
+  background: #b7b89f;
+}
+
+/*Divider*/
+	
+.soft-divider {
+  width: 400px;
+  height: 1px;
+  background: linear-gradient(to right, #3c3c3c, #b7b89f);
+  margin: 40px auto;
+  border-radius: 2px;
+}
+
+	
+/* This is for gover blur */
+table:hover tbody tr:not(:hover) {
+  filter: blur(3px);
+  opacity: 0.5;
+}
+
+tr {
+  transition: filter 0.25s ease, opacity 0.25s ease, background 0.25s ease;
+  cursor: pointer;
+}
+
+tr:hover td {
+  background: #cc8867;
+  color: #000000;
+  font-weight: 600;
+}
+
+
+	/*==============Button================*/
+	
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo-wrapper">
+    <div class="logo-text">MyPage</div>
+    <div class="logo-triangle"></div>
+	<a href="https://mail.google.com/mail/?view=cm&fs=1&to=auni9148@gmail.com" class="header-button liquid-morph-element-2"><span>Contact Me</span></a>
+  </div>
+</header>
+	
+	
+<!-- Hamburger menu -->
+<input type="checkbox" id="menu-icon" class="menu-icon">
+<label for="menu-icon" class="menu-label">
+  <span></span>
+  <span></span>
+  <span></span>
+</label>
+	
+	
+<!-- Navigation show after click the hamburger menu -->
+<nav class="nav">
+  <ul>
+    <li><a href="Homepage.html">Home</a></li>
+    <li><a href="MyBiodata.html">Biodata</a></li>
+    <li><a href="MyPortfolio.html">Portfolio</a></li>
+    <li><a href="MyVideoPage.html">My Video</a></li>
+	<li><a href="MyComments.html">Comments</a></li>
+  </ul>
+</nav>
+
+
+<section class="intro">
+  <h1>Hello, I'm <span>Auni</span></h1>
+<div class="soft-divider"></div>
+
+  <p>
+    I am a Multimedia Technology student that fall in love with writing and
+    creative expression. This page will show my academic background and
+    personal interests as part of my digital portfolio. Have fun!
+  </p>
+</section>
+
+	<!--This is the table include the information-->
+	
+<section class="table-container">
+  <table>
+    <thead>
+      <tr>
+        <th>Category</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Name</td>
+        <td>Auni Batrisyia binti Mohd Salmi</td>
+      </tr>
+      <tr>
+        <td>Programme</td>
+        <td>Multimedia Technology</td>
+      </tr>
+      <tr>
+        <td>University</td>
+        <td>Universiti Malaysia Sabah (UMSKAL)</td>
+      </tr>
+      <tr>
+        <td>Year of Study</td>
+        <td>Year 3</td>
+      </tr>
+      <tr>
+        <td>Creative Interest</td>
+        <td>Writing, Multimedia</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!--=======Birds at the background=======-->
+
+	<div class="bird-background">
+
+<div class="bird-container bird-container-one">
+   <div class="bird-purple bird-one"></div>
+</div>        
+<div class="bird-container bird-container-two">
+  <div class="bird bird-two"></div>
+</div>  
+ <div class="bird-container bird-container-three">
+   <div class="bird-purple bird-three"></div>
+ </div> 
+ <div class="bird-container bird-container-four">
+   <div class="bird bird-four"></div>
+ </div>
+	
+<!--Adding two more birds at top of pages to make it more lively-->
+	
+ <div class="bird-container-special bird-container-five">
+	<div class="bird-purple bird-five"></div>
+	</div>
+ <div class="bird-container-special bird-container-six">
+	<div class="bird bird-six"></div>
+	</div>
+	</div>
+	
+	
+<!--Footer-->
+<footer class="footer">
+  &copy; 2025 MyPage. All rights reserved.
+ <a href="https://mail.google.com/mail/?view=cm&fs=1&to=auni9148@gmail.com">Contact Me</a>
+</footer>
+</body>
+</html>

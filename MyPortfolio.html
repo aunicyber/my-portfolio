@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<title>My Portfolio</title>
+
+<!-- SAME FONTS AS HOMEPAGE -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="bird.css">
+	
+<style>
+	
+/*This is Card Style showing the portfolio*/
+
+	/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Headings ===== */
+.page-title {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 4rem;
+  color: #3c3c3c;
+  display: inline-block;
+  padding: 10px 25px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+}
+
+.page-intro {
+  color: #777c6d;
+  margin-bottom: 50px;
+}
+	
+.section-title-1, .section-title-2 {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 2.5rem;
+  color: #3c3c3c; /* main text color */
+  text-align: center;
+  display: inline-block;
+  padding: 10px 25px;
+  border: 1px solid #615f5f;
+  margin-bottom: 30px;
+  box-shadow: 
+    #615f5f 5px -5px;             /* This is earthy layer */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.section-title-1:hover, .section-title-2:hover {
+  transform: translateY(-3px);
+  box-shadow: 
+    #615f5f 5px -5px;             /* greenish hover layer */
+}
+
+/* ===== SECTION TOGGLE ===== */
+.section-toggle {
+  padding: 12px 35px;
+  border-radius: 20px;
+  border: 1px solid #b7b89f;
+  background: #777c6d;
+  color: #ffffff;
+  font-family: 'PT Sans', sans-serif;
+  cursor: pointer;
+  margin-bottom: 40px;
+}
+
+.section-toggle:hover {
+  background: #b7b89f;
+  color: #3c3c3c;
+}
+
+/* ===== PORTFOLIO GRID ===== */
+.portfolio-section {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* ===== FLIP CARD ===== */
+.flip-card-container {
+  width: 260px;
+  height: 400px;
+  perspective: 1000px;
+}
+
+.flip-card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.8s ease;
+}
+
+.flip-card-container:hover .flip-card {
+  transform: rotateY(180deg);
+}
+
+/* ===== FRONT & BACK ===== */
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  backface-visibility: hidden;
+  background-color: #b5c29b;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+	
+/*Novella section tittle*/
+	
+.novella-section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto 80px;
+}
+
+.section-title-1 {
+  text-align: center; 
+  margin-bottom: 30px;
+}
+
+
+/* ===== FRONT WIND SEEKER===== */
+.card-front img {
+  width: 100%;
+  height: 85%;
+  object-fit: cover;
+}
+	
+.text-card .card-front {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 15px;
+}
+
+.text-card .card-front h2 {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 1.3rem;
+  color: #3c3c3c;
+  margin-bottom: 10px;
+}
+
+	.text-card .card-front img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* ===== BACK ===== */
+.card-back {
+  transform: rotateY(180deg);
+  background-color: #3c3c3c;
+  color: #cbcbcb;
+  
+  display: flex;           /* enables flexbox */
+  flex-direction: column;  /* stack items vertically */
+  justify-content: center; /* vertical centering */
+  align-items: center;     /* horizontal centering */
+  text-align: center;      /* center text inside */
+  
+  padding: 30px;           /* optional, keeps spacing */
+}
+
+.card-back p {
+  margin-bottom: 15px;
+}
+
+.genre {
+  color: #b7b89f;
+  font-size: 0.9rem;
+}
+
+/* ===== BUTTON ===== */
+.card-back button {
+  padding: 10px 22px;
+  border-radius: 18px;
+  border: 1px solid #cc8867;
+  background: transparent;
+  color: #eeeeee;
+  cursor: pointer;
+}
+
+.card-back button:hover {
+  background: #cc8867;
+  color: #3c3c3c;
+}
+
+/* ===== TEXT ONLY CARD ===== */
+.text-card .card-front {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.text-card .card-front h2 {
+  font-size: 1.4rem;
+  background: none;
+}
+	
+/* ===== Image picure for Cerpen Cereka ===== */
+
+	.text-card .card-front {
+		display: flex;
+		flex-direction: column;
+	}
+	
+	.text-card .card-front h2 {
+		padding: 15px 0;
+	}
+	
+	.text-card .card-front img {
+		height: auto;
+		max-height: 250px;
+		object-fit: contain;
+		background: #b5c29b
+		
+		
+	}
+	
+
+/* ===== CEREKA ===== */
+.cereka {
+  margin-top: 100px;
+}
+
+.cereka img {
+  width: 100px;
+  margin-bottom: 15px;
+  border-radius: 20px;
+}
+
+.cereka-btn {
+  margin-top: 20px;
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 18px;
+  background: #777c6d;
+  color: white;
+  text-decoration: none;
+}
+
+.cereka-btn:hover {
+  background: #b7b89f;
+  color: #3c3c3c;
+
+}
+
+/* ===== RESPONSIVE ===== */
+@media screen and (max-width: 768px) {
+  .portfolio-section {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+	
+	
+	
+</style>	
+	
+	
+	
+</head>
+
+<body>
+	
+	
+<!-- Hamburger -->
+<input type="checkbox" id="menu-icon" class="menu-icon">
+<label for="menu-icon" class="menu-label">
+  <span></span>
+  <span></span>
+  <span></span>
+</label>
+	
+	
+<!-- Navigation -->
+<nav class="nav">
+  <ul>
+    <li><a href="Homepage.html">Home</a></li>
+    <li><a href="MyBiodata.html">Biodata</a></li>
+    <li><a href="MyPortfolio.html">Portfolio</a></li>
+    <li><a href="MyVideoPage.html">My Video</a></li>
+	<li><a href="MyComments.html">Comments</a></li>
+  </ul>
+</nav>
+
+	
+<!--====== Logo and button=====-->
+	
+ <div class="logo-wrapper">
+    <div class="logo-text">MyPage</div>
+    <div class="logo-triangle"></div>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=auni9148@gmail.com" class="header-button liquid-morph-element-2"><span>Contact Me</span></a>
+  </div>
+	
+<!--========My Portfolio section==========-->
+	
+<div class="page-content">
+<h1 class="page-title">My Portfolio</h1>
+<p class="page-intro">
+Writing has always been my passion. Below are my works from recent years.
+</p>
+
+<!-- ===== Novella section ===== -->
+<section class="novella-section">
+<h2 class="section-title-1">Novella</h2>
+<div class="portfolio-section">
+
+  <!-- CARD 1 -->
+  <div class="flip-card-container text-card">
+    <div class="flip-card">
+
+      <div class="card-front">
+        <img src="WS1.jpeg" alt="Wind Seeker">
+        <h2>Wind Seeker 1</h2>
+      </div>
+
+      <div class="card-back">
+        <p>Pengembaraan Arjuna dan sahabat-sahabatnya mencari bunga dewangga.</p>
+        <p class="genre">Fantasy</p>
+        <a href="https://shopee.com.my/search?shop=236346293&keyword=Wind%20Seeker" target="_blank">
+  		<button>Beli Sini</button>
+		</a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CARD 2 -->
+  <div class="flip-card-container text-card">
+    <div class="flip-card">
+
+      <div class="card-front">
+        <img src="WS2.jpeg" alt="Wind Seeker Kebangkitan Musuh">
+        <h2>Wind Seeker 2</h2>
+      </div>
+
+      <div class="card-back">
+        <p>Kesinambungan kisah anak-anak muda yang mencari kebenaran tentang keberadaan Arjuna.</p>
+        <p class="genre">Fantasy</p>
+        <a href="https://shopee.com.my/search?shop=236346293&keyword=Wind%20Seeker:%20Kebangkitan%20Musuh" target="_blank">
+  		<button>Beli Sini</button>
+		</a>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+</section>
+<!-- ===== Shot stories ===== -->
+
+<h2 class="section-title-2">Short Stories</h2>
+
+<div class="portfolio-section">
+
+  <div class="flip-card-container text-card">
+    <div class="flip-card">
+      <div class="card-front">
+        <h2>Lebih Hidup</h2>
+		  <img src="1.png" alt="Lebih Hidup">
+      </div>
+      <div class="card-back">
+        <p>Persembahan wayang kulit yang diiringi kehilangan penduduk kampung, termasuklah sahabatnya.</p>
+        <p class="genre">Misteri</p>
+        <a href="https://cereka.app/" target="_blank">
+ 	    <button>Baca Sini</button>
+		</a>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="flip-card-container text-card">
+    <div class="flip-card">
+		
+      <div class="card-front">
+        <h2>Memori</h2>
+		  <img src="2.png" alt="Memori">
+      </div>
+      <div class="card-back">
+        <p>Kisah yang lama berulang kembali di dalam mimpi.</p>
+        <p class="genre">Drama</p>
+         <a href="https://cereka.app/" target="_blank">
+ 	    <button>Baca Sini</button>
+		</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="flip-card-container text-card">
+    <div class="flip-card">
+      <div class="card-front">
+        <h2>Akulah yang Sebenar</h2>
+		  <img src="3.png" alt="Akulah yang Sebenar">
+      </div>
+      <div class="card-back">
+        <p>Dia palsu, akulah yang sebenar</p>
+        <p class="genre">Misteri</p>
+         <a href="https://cereka.app/" target="_blank">
+ 	    <button>Baca Sini</button>
+		</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+	</div>
+<!--=======BIRDS=======-->
+
+	<div class="bird-background">
+
+<div class="bird-container bird-container-one">
+   <div class="bird-purple bird-one"></div>
+</div>        
+<div class="bird-container bird-container-two">
+  <div class="bird bird-two"></div>
+</div>  
+ <div class="bird-container bird-container-three">
+   <div class="bird-purple bird-three"></div>
+ </div> 
+ <div class="bird-container bird-container-four">
+   <div class="bird bird-four"></div>
+ </div>
+	
+<!--Adding two more birds at top of pages to make it more lively-->
+	
+ <div class="bird-container-special bird-container-five">
+	<div class="bird-purple bird-five"></div>
+	</div>
+ <div class="bird-container-special bird-container-six">
+	<div class="bird bird-six"></div>
+	</div>
+	</div>
+<!-- ===== CEREKA ===== -->
+<div class="cereka">
+  <img src="Cereka.png" alt="Cereka App">
+  <p>My short stories are published on the Cereka app.</p>
+  <a href="https://cereka.app/" class="cereka-btn" target="_blank">
+  Download Cereka
+</a>
+
+</div>
+	
+<!--Footer-->
+<footer class="footer">
+  &copy; 2025 MyPage. All rights reserved.
+ <a href="https://mail.google.com/mail/?view=cm&fs=1&to=auni9148@gmail.com">Contact Me</a>
+</footer>
+	
+
+</body>
+</html>

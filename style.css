@@ -1,0 +1,340 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+/*=============LOGO SECTION ACROSS EVERY PAGE================*/
+
+
+/* ===== Logo & Header ===== */
+.logo-wrapper {
+  position: relative;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space between logo elements */
+  z-index: 999;
+}
+
+.logo-text {
+  font-family: 'Poppins', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #3c3c3c;
+  letter-spacing: 1px;
+}
+
+.logo-triangle {
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 14px solid #cc8867;
+  transform: rotate(15deg);
+}
+
+/* Header button beside logo */
+.header-button {
+  margin-left: 15px;
+  width: 120px;
+  height: 40px;
+  font-size: 0.9rem;
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  background: #777c6d;
+  color: #ffffff;
+  font-family: 'PT Sans', sans-serif;
+  font-weight: 600;
+  transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  z-index: 2;
+}
+
+.header-button span {
+  z-index: 2;
+}
+
+.header-button::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: conic-gradient(
+    #b7b89f 0deg,
+    #777c6d 120deg,
+    #b7b89f 240deg
+  );
+  transition: all 0.6s ease;
+  opacity: 0;
+  transform: scale(0);
+}
+
+.header-button:hover {
+  border-radius: 10px;
+  transform: rotate(3deg);
+}
+
+.header-button:hover::before {
+  opacity: 0.5;
+  transform: scale(2);
+}
+
+
+/* Liquid morph element */
+
+
+.liquid-morph-element-2 {
+  width: 120px;
+  height: 40px;
+  background: #3c3c3c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  text-decoration: none;
+  transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+
+/*===================Footer====================*/
+
+/* ======== Footer ========*/
+	
+.footer {
+  margin-top: 50px;
+  width: 100%;
+  background-color: #3c3c3c; /* dark for contrast */
+  color: #eeeeee;
+  text-align: center;
+  padding: 20px 0;
+  left: 0px;
+  bottom: 0px;
+  font-family: 'PT Sans', sans-serif;
+  font-size: 0.9rem;
+}
+
+/* Small decorative triangle on footer */
+.footer::before {
+  content: '';
+  position: static;
+  top: -10px; /* above footer */
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+  width: 20px;
+  height: 20px;
+  background: #cc8867; /* matches your gradient highlight */
+}
+
+/* Hover footer button */
+.footer a {
+  color: #b7b89f;
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 10px;
+}
+
+.footer a:hover {
+  color: #ffffff;
+}
+	
+#fw-footer {
+  overflow: hidden;
+}
+
+/* Hamburger icon */
+.menu-icon {
+  display: none; /* hidden checkbox */
+}
+
+.menu-label {
+  position: fixed;
+  top: 30px;
+  right: 30px;
+  width: 35px;
+  height: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  z-index: 999;
+}
+
+.menu-label span {
+  display: block;
+  height: 4px;
+  width: 100%;
+  background: #353746;
+  border-radius: 2px;
+  transition: 0.4s;
+}
+
+/* Transform hamburger to X */
+.menu-icon:checked + .menu-label span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+
+.menu-icon:checked + .menu-label span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-icon:checked + .menu-label span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* Nav panel */
+.nav {
+  position: fixed;
+  top: 0;
+  right: 0; /* start aligned with screen */
+  width: 0; /* hidden initially */
+  height: 100vh; /* full height */
+  background-color: #353746;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  transition: width 0.3s ease;
+  z-index: 500;
+}
+
+/* When menu checked, expand width */
+.menu-icon:checked ~ .nav {
+  width: 20%; /* your desired width */
+}
+
+/* Nav links */
+.nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease 0.3s; /* fade in after panel opens */
+}
+
+.menu-icon:checked ~ .nav ul {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.nav ul li {
+  margin: 30px 0;
+}
+
+.nav ul li a {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #eeeeee;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav ul li a:hover {
+  color: #b7b89f;
+}
+
+
+/*=============BODY================*/
+
+body {
+  background-color: #eeeeee;
+  font-family: 'PT Sans', sans-serif;
+  text-align: center;
+  padding-top: 20px;
+  overflow-x: hidden; /* prevent horizontal scroll */
+}
+
+
+html, body {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* full viewport height */
+}
+
+
+
+/*=========Cereka-btn code=========*/
+
+/* Base button style */
+.cereka-btn {
+  position: relative;
+  display: inline-block;
+  padding: 12px 25px;
+  border-radius: 20px;
+  background: #777c6d;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: 'PT Sans', sans-serif;
+  font-weight: 600;
+  overflow: hidden;
+  transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Liquid morph effect */
+.cereka-btn::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: conic-gradient(#b7b89f 0deg, #777c6d 120deg, #b7b89f 240deg);
+  opacity: 0;
+  transform: scale(0);
+  transition: all 0.6s ease;
+  z-index: 0;
+}
+
+.cereka-btn:hover {
+  border-radius: 10px;
+  transform: rotate(3deg);
+}
+
+.cereka-btn:hover::before {
+  opacity: 0.5;
+  transform: scale(2);
+}
+
+/* Keep text above effect */
+.cereka-btn {
+  position: relative;
+  z-index: 1;
+}
+
+
+/*Animation Section*/
+
+.comments-section {
+  position: relative;
+  max-width: 800px;
+  margin: 100px auto 0;
+  z-index: 1; /* content is above bg */
+}
+
+.bg-animation {
+  position: absolute;       /* stays behind content */
+  bottom: 150px;
+  left: 200px;
+  width: 800px;             /* match Animate stage width */
+  height: 600px;            /* match Animate stage height */
+  z-index: -1;
+  pointer-events: none;
+  transform: scale(1);    /* shrink to fit nicely */
+  transform-origin: top left;
+}
+
+.bg-animation iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}

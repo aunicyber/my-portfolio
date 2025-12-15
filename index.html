@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Homepage</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+
+	
+<!--============Link style sheet with HTML=============-->
+	
+<link rel="stylesheet" href="style.css">
+	
+<style>
+	
+/*===========Delete blank space ============*/
+
+
+/* ===== Reset & Body ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'PT Sans', sans-serif;
+  background-color: #eeeeee;
+}
+
+/* ===== Split Section ===== */
+.split-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  gap: 30px;
+  padding: 20px;
+}
+
+.left, .right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Image */
+.circle-bg img {
+  width: 350px;
+  border-radius: 50%; 
+  margin-bottom: -40px;
+  transition: transform 0.3s ease;
+}
+
+.circle-bg img:hover {
+  transform: scale(1.05);
+}
+
+.divider {
+  width: 2px;
+  background: linear-gradient(135deg, #b7b89f, #777c6d);
+  height: 70%;
+}
+
+.right h1.Homepage {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 5rem;
+  margin-bottom: 10px;
+  text-align: center;
+  color: #3c3c3c;
+}
+
+.Homepage .letter1 { color: #b7b89f; }
+
+.right p {
+  font-family: 'PT Sans', sans-serif;
+  font-size: 1.2rem;
+  color: #3c3c3c;
+  text-align: center;
+}
+
+/* ===== Liquid Button ===== */
+.liquid-morph-container {
+  margin-top: 20px;
+}
+
+.liquid-morph-element {
+  width: 140px;
+  height: 50px;
+  background: #777c6d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  text-decoration: none;
+  transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+
+.liquid-morph-element span { /*My Portfolio button*/
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-family: 'PT Sans', sans-serif;
+  font-weight: 600;
+  position: relative;
+  z-index: 2;
+}
+
+.liquid-morph-element::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: conic-gradient(
+    #b7b89f 0deg,
+    #777c6d 120deg,
+    #b7b89f 240deg
+  );
+  transition: all 0.5s ease;
+  opacity: 0;
+  transform: scale(0);
+}
+
+.liquid-morph-element:hover {
+  border-radius: 10px;
+  transform: rotate(5deg);
+}
+
+.liquid-morph-element:hover::before {
+  opacity: 0.5;
+  transform: scale(2);
+}
+
+/* ===== Responsive ===== */
+@media screen and (max-width : 770px ){
+  .split-section {
+    flex-direction: column;
+  }
+  .divider { display: none; }
+}
+
+
+
+	
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo-wrapper">
+    <div class="logo-text">MyPage</div>
+    <div class="logo-triangle"></div>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=auni9148@gmail.com" class="header-button liquid-morph-element-2"><span>Contact Me</span></a>
+  </div>
+</header>
+
+<!-- Hamburger -->
+<input type="checkbox" id="menu-icon" class="menu-icon">
+<label for="menu-icon" class="menu-label">
+  <span></span>
+  <span></span>
+  <span></span>
+</label>
+
+<!-- Navigation -->
+<nav class="nav">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="MyBiodata.html">Biodata</a></li>
+    <li><a href="MyPortfolio.html">Portfolio</a></li>
+    <li><a href="MyVideoPage.html">My Video</a></li>
+	<li><a href="MyComments.html">Comments</a></li>
+  </ul>
+</nav>
+
+<!-- Split Section -->
+<div class="split-section">
+  <div class="left">
+    <div class="circle-bg">
+      <img src="My Picture.png" alt="My Picture">
+    </div>
+  </div>
+  <div class="divider"></div>
+  <div class="right">
+    <h1 class="Homepage">
+      H<span class="letter1">O</span>me<span class="letter1">P</span>age
+    </h1>
+    <p>Welcome, this is my portfolio webpage.</p>
+    <div class="liquid-morph-container">
+      <a href="MyPortfolio.html" class="liquid-morph-element">
+        <span>My Portfolio</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+	<footer class="footer">
+  &copy; 2025 MyPage. All rights reserved.
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=auni9148@gmail.com">Contact Me</a>
+</footer>
+
+</body>
+</html>
